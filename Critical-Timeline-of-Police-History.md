@@ -4,20 +4,23 @@ Night Watch is organized in Boston requiring members to patrol the streets at ni
 
 **1704**
 
-The first Slave Patrols are founded in South Carolina and will terrorize communities of color for the next 150 years. Their primary functions are to apprehended escaped enslaved peoples, provide organized terror to deter revolts of enslaved peoples, punish and discipline enslaved peoples in a segregated legal system i.e. Jim Crow. These vigilante groups would later evolve into Southern U.S. police departments tasked with enforcing Jim Crow laws against African American citizens.
+The first slave patrols are founded in South Carolina and will terrorize communities of color for the next 150 years. The main functions of patrols are to apprehended escaped enslaved peoples, provide organized terror to deter revolts of enslaved peoples, and punish and discipline enslaved peoples in a segregated legal system i.e. Jim Crow. These vigilante groups would later evolve into Southern U.S. police departments tasked with enforcing apartheid-like Jim Crow laws against "non-white" peoples.
 
 **1793**
 
 Fugitive Slave laws are passed in the U.S. Congress allowing the capture and return of enslaved peoples to their oppressors.
 
-1808
-: U.S Congress bans the importation of enslaved peoples.
+**1808**
 
-1818
-: Free and enslaved African Americans create the African Methodist Episcopal (AME) church in Charleston, South Carolina. This same year the Charleston City Guard raids and arrests 140 members of the new religious organization citing a law that forbids gatherings of more than 7 Black men in the company of white citizens.
+U.S Congress bans the importation of enslaved peoples.
 
-1820
-: The Charleston Guard Watch reaches a recognizable form and consistently performs daily harassment of enslaved Africans.
+**1818**
+
+Free and enslaved African Americans create the African Methodist Episcopal (AME) church in Charleston, South Carolina. This same year the Charleston City Guard raids and arrests 140 members of the new religious organization citing a law that forbids gatherings of more than 7 Black men in the company of white citizens.
+
+**1820**
+
+The Charleston Guard Watch reaches a recognizable form and consistently performs daily harassment of enslaved Africans.
 
 1822
 : White citizens in Charleston, wary of a rebellion of enslaved people, call for professionalization and enlargement of the City Guard resulting 24-duty and command centralization.

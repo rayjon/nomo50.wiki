@@ -1,17 +1,14 @@
-- 1636
- Boston Night Watch is created
+**1636**
 
-- 1658
- New York Night Watch is created
+Night Watch is organized in Boston requiring members to patrol the streets at night for criminal activity.
 
-1700
-: Philadelphia Night Watch is created
+**1704**
 
-1704
-: The first Slave Patrols are founded in South Carolina and will terrorize communities of color for the next 150 years. Their primary functions are to apprehended escaped enslaved peoples, provide organized terror to deter revolts of enslaved peoples, punish and discipline enslaved peoples in a segregated legal system i.e. Jim Crow. These vigilante groups would later evolve into Southern U.S. police departments tasked with enforcing Jim Crow laws against African American citizens.
+The first Slave Patrols are founded in South Carolina and will terrorize communities of color for the next 150 years. Their primary functions are to apprehended escaped enslaved peoples, provide organized terror to deter revolts of enslaved peoples, punish and discipline enslaved peoples in a segregated legal system i.e. Jim Crow. These vigilante groups would later evolve into Southern U.S. police departments tasked with enforcing Jim Crow laws against African American citizens.
 
-1793
-: Fugitive Slave laws are passed in the U.S. Congress allowing the capture and return of enslaved peoples to their oppressors.
+**1793**
+
+Fugitive Slave laws are passed in the U.S. Congress allowing the capture and return of enslaved peoples to their oppressors.
 
 1808
 : U.S Congress bans the importation of enslaved peoples.
